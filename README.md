@@ -159,6 +159,8 @@ Agent interactions require high throughput and instant finality. Traditional blo
 
 ## 18. Team Members
 - **Aryan Fulari**
+- **Meghana Agnur**
+- **Vidyankshini Vibhute**
 
 ---
 
